@@ -1,0 +1,14 @@
+{
+  "chapters": [
+    {
+      "title": "Глава 1",
+      "pages": [
+        "chapters/ch1/01.jpg",
+        "chapters/ch1/02.jpg",
+        "chapters/ch1/03.jpg",
+        "chapters/ch1/04.jpg",
+        "chapters/ch1/05.jpg"
+      ]
+    }
+  ]
+}
